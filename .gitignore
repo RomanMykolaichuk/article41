@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.env
+.env.*
+results/raw/*
+results/metadata/*
+results/processed/*
+!results/**/README.md
+*.pt
+*.keras
+*.zip
